@@ -107,30 +107,11 @@ C/C++ 기반 알고리즘 문제 해결, Python 기반 AI 실험, Linux 환경�
 
 ### [Semiconductor Back-End Process Digital Twin & Monitoring System](https://github.com/rootjihn/semiconductor-digital-twin)
 
-Dobot Magician, TurtleBot3 Waffle Pi, Raspberry Pi 기반 컨베이어, Intel RealSense와 RoboDK를 활용한  
-**반도체 후공정 디지털 트윈 및 통합 관제 프로젝트**입니다.
-
-팀장으로 일정과 역할을 관리하고, RoboDK 기반 디지털 트윈 설계/구현과  
-Waffle Pi 기반 SLAM/자율주행 물류 이송을 담당했습니다.
-
-<p align="center">
-  <a href="https://github.com/rootjihn/semiconductor-digital-twin">
-    <img src="https://raw.githubusercontent.com/rootjihn/semiconductor-digital-twin/main/images/dashboard-overview.png" width="90%" alt="Semiconductor Digital Twin Dashboard"/>
-  </a>
-</p>
-
-**Key Features**
-
-- RealSense/YOLOv5 기반 웨이퍼 인식
-- Dobot Magician 기반 Pick & Place
-- TurtleBot3 Waffle Pi 기반 SLAM/자율주행 물류 이송
-- Raspberry Pi 기반 컨베이어 제어 및 Modbus 통신
-- RoboDK 기반 웨이퍼/DIE/트레이 후공정 시뮬레이션
-- WebSocket/Vue 기반 장비 상태 및 공정 관제 페이지
+Dobot Magician, TurtleBot3 Waffle Pi, Raspberry Pi 기반 컨베이어, Intel RealSense와 RoboDK를 활용한 반도체 후공정 디지털 트윈 및 관제 프로젝트입니다.  
+팀장으로 프로젝트를 관리하고, RoboDK 기반 공정 시뮬레이션과 Waffle Pi 기반 SLAM/자율주행 물류 이송을 담당했습니다.
 
 **Tech Stack**  
 `Python` `ROS2` `RoboDK` `TurtleBot3 Waffle Pi` `Dobot Magician` `Raspberry Pi` `RealSense` `YOLOv5` `Modbus` `WebSocket` `Vue.js`
-
 <p>
   <a href="https://github.com/rootjihn/semiconductor-digital-twin">
     <img src="https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github&logoColor=white"/>
